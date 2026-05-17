@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Sistema Escolar MCJ
+    </title>
+
+    <!-- CSS -->
+
+    <link
+    rel="stylesheet"
+    href="style.css">
+
+    <!-- ÍCONES -->
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ===================== LOGIN ===================== -->
+
+    <section
+    id="login"
+    class="login">
+
+        <div class="card-login">
+
+            <div class="titulo-login">
+
+                <i class="fa-solid fa-school"></i>
+
+                <h1>
+                    Sistema Escolar MCJ
+                </h1>
+
+            </div>
+
+            <p>
+                Controle Inteligente de Agendamentos
+            </p>
+
+            <!-- TIPO -->
+
+            <div class="grupo-input">
+
+                <label>
+                    Tipo de acesso
+                </label>
+
+                <select id="tipoAcesso">
+
+                    <option>
+                        Professor
+                    </option>
+
+                    <option>
+                        Gestor
+                    </option>
+
+                    <option>
+                        Administrador
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- USUÁRIO -->
+
+            <div class="grupo-input">
+
+                <label>
+                    Usuário
+                </label>
+
+                <input
+                type="text"
+                id="usuario"
+                placeholder="Digite o usuário">
+
+            </div>
+
+            <!-- SENHA -->
+
+            <div class="grupo-input">
+
+                <label>
+                    Senha
+                </label>
+
+                <input
+                type="password"
+                id="senha"
+                placeholder="Digite a senha">
+
+            </div>
+
+            <!-- BOTÕES -->
+
+            <button id="entrar">
+                Entrar
+            </button>
+
+            <button
+            class="secundario"
+            id="abrirCadastro">
+
+                Criar Conta
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ===================== CADASTRO ===================== -->
+
+    <section
+    id="cadastroTela"
+    class="cadastro">
+
+        <div class="card-login">
+
+            <h1>
+                Cadastro
+            </h1>
+
+            <!-- TIPO -->
+
+            <div class="grupo-input">
+
+                <label>
+                    Tipo de acesso
+                </label>
+
+                <select id="novoTipo">
+
+                    <option>
+                        Professor
+                    </option>
+
+                    <option>
+                        Gestor
+                    </option>
+
+                    <option>
+                        Administrador
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- NOVO USUÁRIO -->
+
+            <div class="grupo-input">
+
+                <label>
+                    Novo Usuário
+                </label>
+
+                <input
+                type="text"
+                id="novoUsuario">
+
+            </div>
+
+            <!-- NOVA SENHA -->
+
+            <div class="grupo-input">
+
+                <label>
+                    Nova Senha
+                </label>
+
+                <input
+                type="password"
+                id="novaSenha">
+
+            </div>
+
+            <!-- BOTÕES -->
+
+            <button id="cadastrar">
+                Cadastrar
+            </button>
+
+            <button
+            class="secundario"
+            id="voltarLogin">
+
+                Voltar
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ===================== PAINEL ===================== -->
+
+    <section
+    id="painel"
+    class="painel">
+
+        <!-- TOPO -->
+
+        <header class="topo">
+
+            <div class="topo-esquerda">
+
+                <div class="icone-topo">
+
+                    <i class="fa-solid fa-school"></i>
+
+                </div>
+
+                <div>
+
+                    <h1>
+                        Painel Escolar
+                    </h1>
+
+                    <p id="cargoUsuario">
+                        Professor
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="acoes-topo">
+
+                <button id="tema">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <button id="sair">
+                    Sair
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- ===================== ESTOQUE ===================== -->
+
+        <section class="estoque">
+
+            <div class="card-estoque">
+
+                <h3>
+                    Notebook Positivo
+                </h3>
+
+                <span id="positivo">
+                    40 disponíveis
+                </span>
+
+            </div>
+
+            <div class="card-estoque">
+
+                <h3>
+                    Chromebook
+                </h3>
+
+                <span id="chromebook">
+                    30 disponíveis
+                </span>
+
+            </div>
+
+            <div class="card-estoque">
+
+                <h3>
+                    Notebook Técnico
+                </h3>
+
+                <span id="tecnico">
+                    35 disponíveis
+                </span>
+
+            </div>
+
+            <div class="card-estoque">
+
+                <h3>
+                    Tablets
+                </h3>
+
+                <span id="tablet">
+                    12 disponíveis
+                </span>
+
+            </div>
+
+            <div class="card-estoque">
+
+                <h3>
+                    Sala de Informática
+                </h3>
+
+                <span id="sala">
+                    1 disponível
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- ===================== FORMULÁRIO ===================== -->
+
+        <section class="formulario">
+
+            <h2>
+                Novo Agendamento
+            </h2>
+
+            <div class="grid-form">
+
+                <!-- PROFESSOR -->
+
+                <div class="grupo-input">
+
+                    <label>
+                        Professor
+                    </label>
+
+                    <input
+                    type="text"
+                    id="professor">
+
+                </div>
+
+                <!-- TURMA -->
+
+                <div class="grupo-input">
+
+                    <label>
+                        Turma
+                    </label>
+
+                    <select id="turma">
+
+                        <option>
+                            Escolha a turma
+                        </option>
+
+                        <option>1A</option>
+                        <option>1B</option>
+                        <option>1C</option>
+                        <option>1D</option>
+
+                        <option>2A</option>
+                        <option>2B</option>
+                        <option>2C</option>
+
+                        <option>3A</option>
+                        <option>3B</option>
+                        <option>3C</option>
+
+                    </select>
+
+                </div>
+
+                <!-- MATÉRIA -->
+
+                <div class="grupo-input">
+
+                    <label>
+                        Matéria
+                    </label>
+
+                    <select id="materia">
+
+                        <option>
+                            Escolha a matéria
+                        </option>
+
+                        <option>Português</option>
+                        <option>Matemática</option>
+                        <option>História</option>
+                        <option>Geografia</option>
+                        <option>Ciências</option>
+                        <option>Biologia</option>
+                        <option>Química</option>
+                        <option>Física</option>
+                        <option>Artes</option>
+                        <option>Educação Física</option>
+                        <option>Inglês</option>
+                        <option>Redação e Leitura</option>
+                        <option>Outra</option>
+
+                    </select>
+
+                    <!-- OUTRA MATÉRIA -->
+
+                    <input
+                    type="text"
+                    id="outraMateria"
+                    placeholder="Digite a matéria"
+                    style="display:none; margin-top:10px;">
+
+                </div>
+
+                <!-- APARELHO -->
+
+                <div class="grupo-input">
+
+                    <label>
+                        Aparelho
+                    </label>
+
+                    <select id="aparelho">
+
+                        <option>
+                            Escolha o aparelho
+                        </option>
+
+                        <option>
+                            Notebook Positivo
+                        </option>
+
+                        <option>
+                            Chromebook
+                        </option>
+
+                        <option>
+                            Notebook Técnico
+                        </option>
+
+                        <option>
+                            Tablets
+                        </option>
+
+                        <option>
+                            Sala de Informática
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- DIA -->
+
+                <div class="grupo-input">
+
+                    <label>
+                        Dia da Semana
+                    </label>
+
+                    <select id="dia">
+
+                        <option>
+                            Escolha o dia
+                        </option>
+
+                        <option>Segunda-feira</option>
+                        <option>Terça-feira</option>
+                        <option>Quarta-feira</option>
+                        <option>Quinta-feira</option>
+                        <option>Sexta-feira</option>
+
+                    </select>
+
+                </div>
+
+                <!-- DATA -->
+
+                <div class="grupo-input">
+
+                    <label>
+                        Data
+                    </label>
+
+                    <input
+                    type="date"
+                    id="data">
+
+                </div>
+
+                <!-- QUANTIDADE -->
+
+                <div
+                class="grupo-input"
+                id="grupoQuantidade">
+
+                    <label>
+                        Quantidade
+                    </label>
+
+                    <input
+                    type="number"
+                    id="quantidade"
+                    min="1">
+
+                </div>
+
+            </div>
+
+            <!-- ===================== HORÁRIOS ===================== -->
+
+            <div class="horarios">
+
+                <h3>
+                    Horários
+                </h3>
+
+                <div class="lista-horarios">
+
+                    <label>
+
+                        <input
+                        type="checkbox"
+                        class="hora"
+                        value="07:00 - 07:50">
+
+                        07:00 - 07:50
+
+                    </label>
+
+                    <label>
+
+                        <input
+                        type="checkbox"
+                        class="hora"
+                        value="07:50 - 08:40">
+
+                        07:50 - 08:40
+
+                    </label>
+
+                    <label>
+
+                        <input
+                        type="checkbox"
+                        class="hora"
+                        value="08:40 - 09:30">
+
+                        08:40 - 09:30
+
+                    </label>
+
+                    <label>
+
+                        <input
+                        type="checkbox"
+                        class="hora"
+                        value="09:50 - 10:40">
+
+                        09:50 - 10:40
+
+                    </label>
+
+                    <label>
+
+                        <input
+                        type="checkbox"
+                        class="hora"
+                        value="10:40 - 11:30">
+
+                        10:40 - 11:30
+
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- BOTÃO -->
+
+            <button id="agendar">
+                Agendar
+            </button>
+
+        </section>
+
+        <!-- ===================== PESQUISA ===================== -->
+
+        <section class="pesquisa">
+
+            <input
+            type="text"
+            id="pesquisa"
+            placeholder="Pesquisar reservas...">
+
+        </section>
+
+        <!-- ===================== AÇÕES ===================== -->
+
+        <section class="acoes">
+
+            <button id="limparReservas">
+                Limpar Reservas
+            </button>
+
+        </section>
+
+        <!-- ===================== AGENDAMENTOS ===================== -->
+
+        <section
+        id="agendamentos"
+        class="agendamentos">
+
+        </section>
+
+    </section>
+
+    <!-- ===================== SCRIPT ===================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
